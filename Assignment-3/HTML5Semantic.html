@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Semantic Blog — Example</title>
+  <style>
+    /* Minimal styling for clarity */
+    :root {
+      --maxw: 1000px;
+      --accent: #2b6cb0;
+      --muted: #666;
+      --card: #fff;
+      --bg: #f5f7fb;
+      --gap: 1rem;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+        Arial;
+      margin: 0;
+      background: var(--bg);
+      color: #222;
+      line-height: 1.5;
+      display: flex;
+      justify-content: center;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: var(--maxw);
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 320px;
+      gap: 1.5rem;
+    }
+
+    header.site-header {
+      grid-column: 1 / -1;
+      background: var(--card);
+      padding: 1rem 1.25rem;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      box-shadow: 0 6px 18px rgba(20, 30, 40, 0.06);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.25rem;
+      color: var(--accent);
+    }
+
+    nav.main-nav a {
+      margin-left: 0.75rem;
+      text-decoration: none;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    main {
+      background: var(--card);
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 6px 18px rgba(20, 30, 40, 0.04);
+    }
+
+    article.post {
+      margin-bottom: 1.25rem;
+      border-bottom: 1px solid #eef2f6;
+      padding-bottom: 1.25rem;
+    }
+
+    article.post:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .post-header {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .post-header img {
+      width: 120px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+
+    .post-meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .excerpt {
+      margin-top: 0.6rem;
+      color: #333;
+    }
+
+    aside {
+      background: var(--card);
+      padding: 1rem;
+      border-radius: 10px;
+      height: fit-content;
+      box-shadow: 0 6px 18px rgba(20, 30, 40, 0.04);
+    }
+
+    .author-bio {
+      display: flex;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    .author-bio img {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    footer.site-footer {
+      grid-column: 1 / -1;
+      margin-top: 1rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+      header.site-header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav.main-nav {
+        margin-top: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="document" aria-label="Blog example layout">
+
+    <!-- Header -->
+    <header class="site-header" role="banner">
+      <h1>Everyday Web</h1>
+
+      <!-- Navigation -->
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#posts">Posts</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Main content area -->
+    <main role="main" aria-labelledby="blog-heading">
+      <h2 id="blog-heading" style="margin-top:0">Latest Posts</h2>
+
+      <!-- Blog article #1 -->
+      <article class="post" aria-labelledby="post1-title">
+        <div class="post-header">
+          <img src="https://via.placeholder.com/240x160.png?text=Post+1" alt="Mountain sunrise">
+          <div>
+            <h3 id="post1-title" style="margin:0">A Morning Routine That Actually Works</h3>
+            <div class="post-meta">
+              <span>By <strong>Priya Sharma</strong></span> ·
+              <time datetime="2025-08-01">Aug 1, 2025</time> ·
+              <span>Reading: 4 min</span>
+            </div>
+          </div>
+        </div>
+        <p class="excerpt">
+          Small changes to your morning can compound into huge benefits. We explore practical steps that are easy to follow and sustainable.
+        </p>
+        <section aria-label="Post 1 content snippet">
+          <p style="margin:0.5rem 0 0;">Tags: <em>productivity</em>, <em>habits</em></p>
+        </section>
+      </article>
+
+      <!-- Blog article #2 -->
+      <article class="post" aria-labelledby="post2-title">
+        <div class="post-header">
+          <img src="https://via.placeholder.com/240x160.png?text=Post+2" alt="Coding on laptop">
+          <div>
+            <h3 id="post2-title" style="margin:0">Intro to Semantic HTML: Why It Matters</h3>
+            <div class="post-meta">
+              <span>By <strong>Aditya Rao</strong></span> ·
+              <time datetime="2025-07-21">Jul 21, 2025</time> ·
+              <span>Reading: 6 min</span>
+            </div>
+          </div>
+        </div>
+        <p class="excerpt">
+          Semantic HTML improves accessibility, SEO, and readability. This post covers common semantic tags and best practices.
+        </p>
+      </article>
+
+      <!-- Blog article #3 -->
+      <article class="post" aria-labelledby="post3-title">
+        <div class="post-header">
+          <img src="https://via.placeholder.com/240x160.png?text=Post+3" alt="Cup of coffee on desk">
+          <div>
+            <h3 id="post3-title" style="margin:0">Design Tips for Clean UI Cards</h3>
+            <div class="post-meta">
+              <span>By <strong>Meera Patel</strong></span> ·
+              <time datetime="2025-06-10">Jun 10, 2025</time> ·
+              <span>Reading: 5 min</span>
+            </div>
+          </div>
+        </div>
+        <p class="excerpt">
+          Card layouts are everywhere. Learn how to craft simple, consistent cards that work across devices.
+        </p>
+      </article>
+
+      <!-- A standalone section (e.g., featured or subscribe) -->
+      <section aria-labelledby="subscribe" style="margin-top:1rem; padding:0.9rem; background:#fff; border-radius:8px;">
+        <h3 id="subscribe" style="margin:0 0 0.5rem 0">Subscribe for weekly tips</h3>
+        <p style="margin:0 0 0.75rem 0; color:var(--muted);">Get a short email every Sunday with the best posts and tutorials.</p>
+        <form action="#" method="post" aria-label="Subscribe form">
+          <label for="email-sub" style="display:block; font-weight:600; margin-bottom:0.3rem;">Email</label>
+          <input id="email-sub" name="email" type="email" required placeholder="you@example.com" style="width:100%; padding:0.5rem; border-radius:6px; border:1px solid #ddd;">
+          <div style="margin-top:0.6rem;">
+            <button type="submit" style="padding:0.5rem 0.9rem; border-radius:6px; border:none; background:var(--accent); color:#fff; cursor:pointer;">Subscribe</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <!-- Sidebar -->
+    <aside role="complementary" aria-labelledby="about-author">
+      <!-- Author bio -->
+      <section id="about-author" class="author-bio" aria-label="Author biography">
+        <img src="https://via.placeholder.com/150.png?text=Author" alt="Author photo of Rahul">
+        <div>
+          <h4 style="margin:0 0 0.25rem 0">Rahul Sen</h4>
+          <p style="margin:0; color:var(--muted); font-size:0.95rem;">
+            Web developer, writer, and coffee enthusiast. I write about productivity and web design.
+          </p>
+        </div>
+      </section>
+
+      <hr style="margin:1rem 0; border:none; border-top:1px solid #eef2f6;">
+
+      <!-- Popular posts -->
+      <section aria-labelledby="popular">
+        <h4 id="popular" style="margin:0 0 0.6rem 0">Popular</h4>
+        <ul style="padding-left:1.1rem; margin:0; color:var(--muted);">
+          <li><a href="#" style="text-decoration:none;">Semantic HTML: Quick Guide</a></li>
+          <li><a href="#" style="text-decoration:none;">Simple CSS Grid Layouts</a></li>
+          <li><a href="#" style="text-decoration:none;">Accessible Forms — Best Practices</a></li>
+        </ul>
+      </section>
+
+      <hr style="margin:1rem 0; border:none; border-top:1px solid #eef2f6;">
+
+      <!-- Tags -->
+      <section aria-labelledby="tags">
+        <h4 id="tags" style="margin:0 0 0.6rem 0">Tags</h4>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+          <small style="background:#eef6ff; padding:0.3rem 0.5rem; border-radius:6px;">html</small>
+          <small style="background:#eef6ff; padding:0.3rem 0.5rem; border-radius:6px;">css</small>
+          <small style="background:#eef6ff; padding:0.3rem 0.5rem; border-radius:6px;">accessibility</small>
+          <small style="background:#eef6ff; padding:0.3rem 0.5rem; border-radius:6px;">productivity</small>
+        </div>
+      </section>
+    </aside>
+
+    <!-- Footer -->
+    <footer class="site-footer" role="contentinfo">
+      <p style="margin:0.25rem 0;">© 2025 Everyday Web · Built with semantic HTML5</p>
+      <p style="margin:0.25rem 0; color:var(--muted); font-size:0.85rem;">Made for demo and learning purposes</p>
+    </footer>
+  </div>
+</body>
+</html>

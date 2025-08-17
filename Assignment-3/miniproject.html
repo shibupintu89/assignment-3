@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Fest 2025</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        background-color: #f9f9f9;
+    }
+
+    header {
+        background: url('https://via.placeholder.com/1200x400/004080/ffffff?text=College+Fest+2025') no-repeat center/cover;
+        height: 300px;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    header h1 {
+        background-color: rgba(0,0,0,0.5);
+        padding: 15px;
+        border-radius: 10px;
+    }
+
+    main {
+        padding: 20px;
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    section {
+        background-color: white;
+        margin-bottom: 20px;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+        color: #004080;
+        margin-top: 0;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+    }
+
+    th, td {
+        border: 1px solid #ddd;
+        padding: 10px;
+        text-align: center;
+    }
+
+    th {
+        background-color: #004080;
+        color: white;
+    }
+
+    ul {
+        list-style: square;
+        padding-left: 20px;
+    }
+
+    form label {
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+    }
+
+    form input, form select, form textarea {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+
+    form input[type="submit"] {
+        background-color: #004080;
+        color: white;
+        border: none;
+        cursor: pointer;
+        margin-top: 15px;
+    }
+
+    form input[type="submit"]:hover {
+        background-color: #003366;
+    }
+</style>
+</head>
+<body>
+
+<!-- Event Banner -->
+<header>
+    <h1>Welcome to College Fest 2025</h1>
+</header>
+
+<main>
+    <!-- About Event -->
+    <section>
+        <h2>About the Event</h2>
+        <p>College Fest 2025 is our annual celebration of creativity, talent, and innovation. Join us for two exciting days filled with cultural performances, competitions, and inspiring talks. Organized by the Student Council, this fest aims to bring together students from different disciplines for a memorable experience.</p>
+    </section>
+
+    <!-- Schedule Table -->
+    <section>
+        <h2>Event Schedule</h2>
+        <table>
+            <tr>
+                <th>Time</th>
+                <th>Activity</th>
+                <th>Venue</th>
+            </tr>
+            <tr>
+                <td>10:00 AM</td>
+                <td>Inauguration Ceremony</td>
+                <td>Main Auditorium</td>
+            </tr>
+            <tr>
+                <td>12:00 PM</td>
+                <td>Dance Competition</td>
+                <td>Open Stage</td>
+            </tr>
+            <tr>
+                <td>02:00 PM</td>
+                <td>Technical Quiz</td>
+                <td>Seminar Hall</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Competitions -->
+    <section>
+        <h2>Competitions</h2>
+        <ul>
+            <li>Dance Battle</li>
+            <li>Drama Contest</li>
+            <li>Photography Challenge</li>
+            <li>Technical Quiz</li>
+            <li>Startup Pitch</li>
+        </ul>
+    </section>
+
+    <!-- Registration Form -->
+    <section>
+        <h2>Register Now</h2>
+        <form>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="competition">Select Competition</label>
+            <select id="competition" name="competition">
+                <option value="dance">Dance Battle</option>
+                <option value="drama">Drama Contest</option>
+                <option value="photo">Photography Challenge</option>
+                <option value="quiz">Technical Quiz</option>
+                <option value="startup">Startup Pitch</option>
+            </select>
+
+            <label for="message">Additional Notes</label>
+            <textarea id="message" name="message" rows="3"></textarea>
+
+            <input type="submit" value="Submit Registration">
+        </form>
+    </section>
+
+    <!-- About Organizers -->
+    <section>
+        <h2>About the Organizers</h2>
+        <p>The College Fest 2025 is organized by the Student Council in collaboration with various departmental clubs. Our goal is to promote talent and foster unity among students while providing a platform to showcase their skills.</p>
+    </section>
+</main>
+
+</body>
+</html>

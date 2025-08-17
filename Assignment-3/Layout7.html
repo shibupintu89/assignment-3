@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flexbox Layout</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    /* Navigation Bar */
+    nav {
+        background-color: #333;
+        color: white;
+        padding: 10px 20px;
+        display: flex;
+        justify-content: space-between; /* Space between logo & links */
+        align-items: center; /* Vertical alignment */
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        margin: 0;
+        padding: 0;
+    }
+
+    nav ul li {
+        margin: 0 15px;
+    }
+
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav ul li a:hover {
+        color: #ffcc00;
+    }
+
+    /* Card Container */
+    .card-container {
+        display: flex;
+        justify-content: center; /* Horizontal center */
+        align-items: center; /* Vertical center */
+        height: 80vh; /* Fill most of the page height */
+        gap: 20px;
+    }
+
+    /* Individual Card */
+    .card {
+        background-color: #f4f4f4;
+        width: 250px;
+        padding: 20px;
+        border-radius: 8px;
+        text-align: center;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+</style>
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav>
+    <div style="font-size: 20px; font-weight: bold;">My Website</div>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Cards Section -->
+<div class="card-container">
+    <div class="card">
+        <h3>Card 1</h3>
+        <p>This is the first card.</p>
+    </div>
+    <div class="card">
+        <h3>Card 2</h3>
+        <p>This is the second card.</p>
+    </div>
+    <div class="card">
+        <h3>Card 3</h3>
+        <p>This is the third card.</p>
+    </div>
+</div>
+
+</body>
+</html>
